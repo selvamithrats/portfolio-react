@@ -1,0 +1,58 @@
+.contact-section {
+  padding: 4rem 2rem;
+  background-color: #def2f1;
+  color: #17252a;
+  text-align: center;
+  min-height: 80vh;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2b7a78;
+  margin-bottom: 1rem;
+}
+
+.contact-intro {
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.contact-info {
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+  color: #17252a;
+}
+
+.contact-info p {
+  margin: 0.5rem 0;
+}
+
+.contact-info a {
+  color: #2b7a78;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+  color: #17252a;
+}
+
+.contact-button {
+  display: inline-block;
+  background-color: #3aafa9;
+  color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  background-color: #2b7a78;
+  transform: scale(1.05);
+}

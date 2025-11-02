@@ -1,0 +1,106 @@
+.home-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5rem 10%;
+  background-color: #ffffff;
+  min-height: 90vh;
+}
+
+/* Left side text */
+.home-content {
+  max-width: 50%;
+}
+
+.home-content h2 {
+  font-size: 2rem;
+  color: #2b7a78;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.home-content h2 span {
+  color: #3aafa9;
+}
+
+.home-content h1 {
+  font-size: 3rem;
+  color: #17252a;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.home-content p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.home-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-primary {
+  background-color: #3aafa9;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #2b7a78;
+}
+
+.btn-outline {
+  border: 2px solid #3aafa9;
+  color: #3aafa9;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background-color: #3aafa9;
+  color: white;
+}
+
+/* Right side image */
+.home-image img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+  border: 5px solid #3aafa9;
+  transition: transform 0.3s ease;
+}
+
+.home-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .home-section {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .home-content {
+    max-width: 100%;
+  }
+
+  .home-image img {
+    width: 250px;
+    height: 250px;
+  }
+}
